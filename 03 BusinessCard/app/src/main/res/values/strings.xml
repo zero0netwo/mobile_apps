@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="name"> Арсений Скилягин</string>
+    <string name="profession"> Потенциальный Андроид-разработчик</string>
+    <string name = "phone"> +79622408881</string>
+    <string name = "city"> Тверь</string>
+    <string name="avatar_description"> Фото владельца визитки</string>
+    <string name = "btn_cave"> Сохранить контакт</string>
+    <string name = "msg_saved"> Контакт сохранен</string>
+    <string name = "email"> emilbersenev69@gmail.com</string>
+</resources>

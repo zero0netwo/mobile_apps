@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Grade</string>
+    <string name="title">Оценка по баллам</string>
+    <string name="input_value">Введите баллы за тест</string>
+    <string name="btn_click">Узнать оценку</string>
+</resources>
